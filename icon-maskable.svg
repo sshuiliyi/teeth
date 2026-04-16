@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="maskBg" x1="96" x2="416" y1="64" y2="448" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#d6f5ee"/>
+      <stop offset="1" stop-color="#9adcca"/>
+    </linearGradient>
+    <linearGradient id="maskAccent" x1="172" x2="340" y1="168" y2="356" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#14a88f"/>
+      <stop offset="1" stop-color="#0d6c5f"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#maskBg)"/>
+  <circle cx="392" cy="122" r="56" fill="#ffffff" opacity=".45"/>
+  <circle cx="130" cy="406" r="38" fill="#ffffff" opacity=".25"/>
+  <path fill="#ffffff" d="M132 156c0-24.3 19.7-44 44-44h160c24.3 0 44 19.7 44 44v108c0 87.5-53.9 152.4-133.8 161.7-6.7.8-13.4 1.2-20.2 1.2s-13.5-.4-20.2-1.2C185.9 416.4 132 351.5 132 264V156Z"/>
+  <path fill="url(#maskAccent)" d="M176 184c0-13.3 10.7-24 24-24h112c13.3 0 24 10.7 24 24v42c0 17.7-14.3 32-32 32h-6c-4.4 0-8 3.6-8 8v56c0 29.8-24.2 54-54 54s-54-24.2-54-54v-56c0-4.4-3.6-8-8-8h-6c-17.7 0-32-14.3-32-32v-42Z"/>
+  <path fill="#ffffff" opacity=".96" d="M214 186c0-7.7 6.3-14 14-14h56c7.7 0 14 6.3 14 14v26c0 8.8-7.2 16-16 16h-52c-8.8 0-16-7.2-16-16v-26Z"/>
+  <path fill="#ffffff" opacity=".96" d="M224 278c0-8.8 7.2-16 16-16h32c8.8 0 16 7.2 16 16v46c0 17.7-14.3 32-32 32s-32-14.3-32-32v-46Z"/>
+  <path fill="#0f8b79" opacity=".14" d="M148 386h216a10 10 0 0 1 0 20H148a10 10 0 0 1 0-20Z"/>
+</svg>

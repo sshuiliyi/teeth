@@ -1,0 +1,28 @@
+{
+  "id": "./",
+  "name": "胖虎牙套",
+  "short_name": "胖虎牙套",
+  "description": "一个离线可用的牙套佩戴时长记录工具，支持开始暂停、跨天统计、历史修正和按实际累计时长判断换下一副牙套。",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f7fbfa",
+  "theme_color": "#dff3ef",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-maskable.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
